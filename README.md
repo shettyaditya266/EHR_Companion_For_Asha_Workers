@@ -1,9 +1,27 @@
-# EHR Companion App for ASHA Workers
+# Asha Kiran - EHR Companion App for ASHA Workers
   
-This is a project built with [Chef](https://chef.convex.dev) using [Convex](https://convex.dev) as its backend.
- You can find docs about Chef with useful information like how to deploy to production [here](https://docs.convex.dev/chef).
-  
-This project is connected to the Convex deployment named [`bold-chihuahua-204`](https://dashboard.convex.dev/d/bold-chihuahua-204).
+## Core Features Implemented:
+1.Multi-language Support (English, Hindi, Kannada, Tamil, Bengali)
+2.User Authentication & Role-based Access (ASHA, PHC Staff, Admin)
+3.Patient Management - Add, search, view, and edit patient records
+4.Visit Recording - Comprehensive visit forms with symptoms, vitals, diagnosis, treatment, medications, and referrals
+5.Schedule Management - Create and manage appointments and activities
+6.Offline Support - Basic offline functionality with sync capabilities
+7.Responsive Design - Works on mobile and desktop devices
+
+## Key Components:
+Dashboard - Overview with quick stats and actions
+Patient List - Search and filter patients by village
+Visit Management - Record detailed visit information
+Schedule View - Manage appointments and activities
+Profile Setup - User onboarding with role selection
+
+## Technical Implementation:
+Frontend: React + TypeScript + Tailwind CSS
+Backend: Convex with real-time updates
+Authentication: Convex Auth with username/password
+Database: Comprehensive schema with proper indexing
+Offline: Local storage with sync queue
   
 ## Project structure
   
@@ -12,10 +30,6 @@ The frontend code is in the `app` directory and is built with [Vite](https://vit
 The backend code is in the `convex` directory.
   
 `npm run dev` will start the frontend and backend servers.
-
-## App authentication
-
-Chef apps use [Convex Auth](https://auth.convex.dev/) with Anonymous auth for easy sign in. You may wish to change this before deploying your app.
 
 ## Developing and deploying your app
 
